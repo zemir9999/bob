@@ -507,7 +507,6 @@
 <body>
 
   <div class="mascot-wrapper">
-    <!-- 마스코트 이미지 파일명을 사용하시는 이미지 이름으로 수정해 주세요 -->
     <img src="dragon.png" alt="마스코트" class="mascot-img" id="mascot">
   </div>
 
@@ -597,7 +596,7 @@
       <div class="receipt-header">
         <div class="receipt-title">ZEMIR'S BOUTIQUE</div>
         <div class="receipt-subtitle">
-          MEAL ORDER RECEIPT • 밥메추 영수증
+          MEAL ORDER SHEET • 밥메추 주문서
         </div>
       </div>
 
@@ -627,7 +626,7 @@
 
       <div class="receipt-footer">
         THANK YOU FOR STREAMING WITH ZEMIR!<br>
-        불꽃 정령 여러분, 맛있게 드세요! 🔥
+        뇽뇽이 여러분, 맛있게 드세요! 🔥
       </div>
 
       <button class="btn-close-only" id="closeBtn">
@@ -640,8 +639,8 @@
 
   <script>
 
-    const MAX_SPINS = 3;
-    const COOLDOWN_TIME = 30 * 60 * 1000;
+    const MAX_SPINS = 5;
+    const COOLDOWN_TIME = 5 * 60 * 1000;
     const ITEM_HEIGHT = 52;
 
     const menuData = {
@@ -778,7 +777,7 @@
 
           spinBtn.textContent = `COOL DOWN (${timeStr})`;
           statusBadge.textContent = 'COOL DOWN ACTIVE';
-          statusText.textContent = `기회를 모두 사용하셨습니다. 30분 후 다시 이용 가능합니다! (${timeStr})`;
+          statusText.textContent = `기회를 모두 사용하셨습니다. 5분 후 다시 이용 가능합니다! (${timeStr})`;
         }
       }
 
@@ -940,7 +939,6 @@
       receiptModal.classList.remove('active');
     });
 
-    // 배경 어두운 부분 클릭 시에도 팝업 닫히도록 편의성 개선 추가
     receiptModal.addEventListener('click', (e) => {
       if (e.target === receiptModal) {
         receiptModal.classList.remove('active');
